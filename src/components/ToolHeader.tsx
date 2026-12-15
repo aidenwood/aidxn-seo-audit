@@ -72,7 +72,7 @@ interface ToolHeaderProps {
   toolsHref?: string;
 }
 
-export default function ToolHeader({ toolName, toolsHref = 'https://tools.aidxn.com' }: ToolHeaderProps) {
+export default function ToolHeader({ toolName, toolsHref = 'https://aidxn.com/tools/' }: ToolHeaderProps) {
   return (
     <header className="sticky top-0 z-50 border-b border-neutral-800/60 bg-neutral-950/60 backdrop-blur-xl">
       <div className="mx-auto flex h-12 w-full max-w-[1920px] items-center justify-between px-5 md:px-10 lg:px-16">

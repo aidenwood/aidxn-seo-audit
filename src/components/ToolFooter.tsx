@@ -20,7 +20,7 @@ export default function ToolFooter({ toolName, githubUrl }: ToolFooterProps) {
           </span>
         </div>
         <div className="flex items-center gap-4 text-[12px] text-neutral-500">
-          <a href="https://tools.aidxn.com" className="transition hover:text-neutral-300">All Tools</a>
+          <a href="https://aidxn.com/tools/" className="transition hover:text-neutral-300">All Tools</a>
           {githubUrl && (
             <a href={githubUrl} className="flex items-center gap-1 transition hover:text-neutral-300">
               <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor">
